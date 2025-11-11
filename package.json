@@ -1,7 +1,10 @@
 {
-  "name": "hello-world",
+  "name": "@iflow-mcp/hello-world-mcp-server",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "dist/server.js",
+  "bin": {
+    "hello-world-mcp-server": "dist/server.js"
+  },
   "scripts": {
     "start": "node dist/server.js",
     "build": "tsc",
@@ -11,8 +14,9 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "Hello World MCP Server - A demonstration MCP server with math tools",
   "dependencies": {
+    "@cfworker/json-schema": "^4.1.1",
     "@modelcontextprotocol/sdk": "^1.8.0",
     "dotenv": "^16.4.7",
     "express": "^5.0.1"
